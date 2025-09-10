@@ -1,0 +1,9 @@
+node_modules
+
+/public/*.yml
+/build
+/public/build
+/server-build
+.env
+
+package-lock.json
